@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyEscape</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                ✈ SkyEscape
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="flights.html">Flights</a></li>
+                <li><a href="hotels.html">Hotels</a></li>
+                <li class="nav-more"><details class="nav-menu">
+                    <summary>More</summary>
+                    <div class="nav-dropdown">
+                        <a href="about.html">About</a>
+                        <a href="contact.html">Contact</a>
+                        <a href="account.html">Account</a>
+                        <a href="login.html">Login</a>
+                        <a href="signup.html">Sign Up</a>
+                    </div>
+                </details>
+            </li>
+            </ul>
+
+            <div class="nav-buttons">
+                <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">Dark mode</button>
+                <a href="cart.html" class="login-btn">Cart <span data-cart-count>0</span></a>
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Explore The World With Confidence</h1>
+
+            <p>
+                Discover luxury destinations, exciting adventures,
+                and unforgettable experiences at unbeatable prices.
+            </p>
+
+            <div class="booking-box">
+
+                <input type="text" name="origin" placeholder="From city or airport">
+
+                <input type="text" name="destination" placeholder="Destination">
+
+                <input type="date" name="departure">
+
+                <input type="date" name="return">
+
+                <select>
+                    <option>Travellers</option>
+                    <option>1 Person</option>
+                    <option>2 People</option>
+                    <option>3 People</option>
+                    <option>4+ People</option>
+                </select>
+
+                <button>Search Flights</button>
+
+            </div>
+
+            <p class="hero-package-link">Planning a full holiday? <a href="packages.html">Browse travel packages</a></p>
+
+        </div>
+
+    </section>
+
+    <!-- DESTINATIONS -->
+
+    <section class="destinations" id="destinations">
+
+        <div class="section-title">
+            <h2>Popular Destinations</h2>
+            <p>Your next adventure starts here.</p>
+        </div>
+
+        <div class="destination-grid">
+
+            <div class="card">
+                <a class="destination-image-link" href="destination.html?id=bali"><img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4" alt="Palm-lined tropical beach in Bali"></a>
+                <div class="card-content">
+                    <h3><a class="destination-name-link" href="destination.html?id=bali">Bali</a></h3>
+                    <p>Beautiful beaches and tropical escapes.</p>
+                    <a class="destination-details-link" href="destination.html?id=bali">Explore Bali</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <a class="destination-image-link" href="destination.html?id=paris"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Paris rooftops and the Eiffel Tower"></a>
+                <div class="card-content">
+                    <h3><a class="destination-name-link" href="destination.html?id=paris">Paris</a></h3>
+                    <p>Romance, culture and iconic landmarks.</p>
+                    <a class="destination-details-link" href="destination.html?id=paris">Explore Paris</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <a class="destination-image-link" href="destination.html?id=tokyo"><img src="https://images.unsplash.com/photo-1542051841857-5f90071e7989" alt="Tokyo street beneath city lights"></a>
+                <div class="card-content">
+                    <h3><a class="destination-name-link" href="destination.html?id=tokyo">Tokyo</a></h3>
+                    <p>Modern city life with ancient traditions.</p>
+                    <a class="destination-details-link" href="destination.html?id=tokyo">Explore Tokyo</a>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FEATURES -->
+
+    <section class="features" id="about">
+
+        <a class="feature" href="flights.html">
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05" alt="Airplane wing above the clouds">
+            <h3>Best Flights</h3>
+            <p>Affordable flights to destinations worldwide.</p>
+        </a>
+
+        <a class="feature" href="hotels.html">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945" alt="Hotel pool overlooking a resort">
+            <h3>Luxury Hotels</h3>
+            <p>Hand-picked hotels and resorts.</p>
+        </a>
+
+        <a class="feature" href="cart.html">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d" alt="Customer paying at a checkout terminal">
+            <h3>Simple Checkout</h3>
+            <p>Review your trip and continue to checkout.</p>
+        </a>
+
+        <a class="feature" href="contact.html">
+            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df" alt="Support team ready to help a customer">
+            <h3>24/7 Support</h3>
+            <p>Help available whenever you need it.</p>
+        </a>
+
+    </section>
+
+    <!-- PACKAGES -->
+
+    <section class="packages" id="packages">
+
+        <div class="section-title">
+            <h2>Featured Packages</h2>
+            <p>Most popular holiday deals.</p>
+        </div>
+
+        <div class="package-grid">
+
+            <div class="package-card">
+
+                <div class="price-tag">€799</div>
+
+                <a href="package.html?id=greek-islands" class="package-image-link"><img src="https://images.unsplash.com/photo-1518684079-3c830dcef090" alt="White buildings overlooking the Greek Islands"></a>
+
+                <div class="package-content">
+
+                    <h3><a class="package-name-link" href="package.html?id=greek-islands">Greek Islands</a></h3>
+
+                    <p>
+                        7 Days • Flights Included •
+                        ⭐ 4.9 Rating
+                    </p>
+
+                    <a class="package-details-link" href="package.html?id=greek-islands">See itinerary & inclusions</a>
+
+                </div>
+
+            </div>
+
+            <div class="package-card">
+
+                <div class="price-tag">€1099</div>
+
+                <a href="package.html?id=dubai-escape" class="package-image-link"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c" alt="Dubai skyline at sunset"></a>
+
+                <div class="package-content">
+
+                    <h3><a class="package-name-link" href="package.html?id=dubai-escape">Dubai Luxury Escape</a></h3>
+
+                    <p>
+                        5 Days • All Inclusive •
+                        ⭐ 4.8 Rating
+                    </p>
+
+                    <a class="package-details-link" href="package.html?id=dubai-escape">See itinerary & inclusions</a>
+
+                </div>
+
+            </div>
+
+            <div class="package-card">
+
+                <div class="price-tag">€649</div>
+
+                <a href="package.html?id=rome-getaway" class="package-image-link"><img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5" alt="The Colosseum in Rome"></a>
+
+                <div class="package-content">
+
+                    <h3><a class="package-name-link" href="package.html?id=rome-getaway">Rome Getaway</a></h3>
+
+                    <p>
+                        4 Days • Breakfast Included •
+                        ⭐ 4.7 Rating
+                    </p>
+
+                    <a class="package-details-link" href="package.html?id=rome-getaway">See itinerary & inclusions</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- NEWSLETTER -->
+
+    <section class="newsletter" id="contact">
+
+        <h2>Get Travel Deals Directly To Your Inbox</h2>
+
+        <p>
+            Subscribe and be the first to know about exclusive offers.
+        </p>
+
+        <div class="newsletter-form">
+
+            <input type="email" placeholder="Enter your email">
+
+            <button>Subscribe</button>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>SkyEscape</h3>
+
+        <p>
+            Making travel simple, affordable and unforgettable.
+        </p>
+
+        <p>
+            Prototype only · © 2026 SkyEscape
+        </p>
+
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>

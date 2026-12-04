@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | SkyEscape</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header><nav class="navbar">
+        <a href="index.html" class="logo">✈ SkyEscape</a>
+        <ul class="nav-links"><li><a href="destinations.html">Destinations</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="flights.html">Flights</a></li>
+            <li><a href="hotels.html">Hotels</a></li>
+            <li class="nav-more">
+                <details class="nav-menu">
+                    <summary>More</summary>
+                    <div class="nav-dropdown">
+                        <a href="about.html">About</a>
+                        <a href="contact.html">Contact</a>
+                        <a href="account.html">Account</a>
+                        <a href="login.html">Login</a>
+                        <a href="signup.html">Sign Up</a>
+                    </div>
+                </details>
+            </li>
+        </ul>
+        <div class="nav-buttons">
+            <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">Dark mode</button>
+            <a href="cart.html" class="login-btn" aria-current="page">Cart <span data-cart-count>0</span></a>
+        </div>
+    </nav></header>
+    <main class="page-main cart-page">
+        <header class="page-heading">
+            <p class="eyebrow">Your shortlist</p>
+            <h1>Trip cart</h1>
+            <p>Keep the escapes you are considering together while you decide.</p>
+        </header>
+        <div class="cart-layout">
+            <section class="cart-items" aria-label="Cart items">
+                <div id="cart-items"></div>
+                <div class="empty-state" id="empty-cart">
+                    <h2>Your cart is waiting for a trip.</h2>
+                    <p>Browse the packages and add the one that catches your eye.</p>
+                    <a class="primary-link" href="packages.html">Browse packages</a>
+                </div>
+            </section>
+            <aside class="order-panel"><h2>Order summary</h2><div class="summary-line"><span>Subtotal</span><strong class="cart-total">€0</strong>
+            </div><div class="summary-line"><span>Taxes</span><span>Included</span></div><div class="summary-line summary-total"><span>Total</span><strong class="cart-total">€0</strong></div>
+            <a class="primary-link checkout-link" id="checkout-link" href="payment.html">Continue to checkout</a><p class="prototype-note">Demo checkout only. No bookings or charges are made.</p></aside>
+        </div>
+    </main>
+    <footer><h3>SkyEscape</h3><p>Making travel simple, affordable and unforgettable.</p><p>Prototype only · © 2026 SkyEscape</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>

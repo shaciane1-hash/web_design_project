@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Account | SkyEscape</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header><nav class="navbar">
+        <a href="index.html" class="logo">✈ SkyEscape</a>
+        <ul class="nav-links">
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="flights.html">Flights</a></li>
+            <li><a href="hotels.html">Hotels</a></li>
+            <li class="nav-more">
+                <details class="nav-menu">
+                    <summary>More</summary>
+                    <div class="nav-dropdown">
+                        <a href="about.html">About</a>
+                        <a href="contact.html">Contact</a>
+                        <a href="account.html">Account</a>
+                        <a href="login.html">Login</a>
+                        <a href="signup.html">Sign Up</a>
+                    </div>
+                </details>
+            </li>
+        </ul>
+        <div class="nav-buttons">
+            <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">Dark mode</button>
+            <a href="cart.html" class="login-btn">Cart <span data-cart-count>0</span></a>
+        </div>
+    </nav></header>
+    <main class="page-main auth-page">
+        <section class="account-panel">
+            <p class="eyebrow">Your SkyEscape</p>
+            <h1>Account</h1>
+            <div id="account-details" hidden>
+                <h2>Welcome, <span id="account-name"></span></h2>
+                <p id="account-email"></p>
+                <p class="prototype-note">This is a local demo session on this browser only.</p>
+                <button class="secondary-button" id="logout-button" type="button">Sign out</button>
+            </div>
+            <div id="account-empty">
+                <p>You are not signed in yet.</p>
+                <a class="primary-link" href="login.html">Sign in</a>
+                <a class="text-link" href="signup.html">Create an account</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <h3>SkyEscape</h3>
+        <p>Prototype only · No real accounts are created.</p>
+        <p>© 2026 SkyEscape</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

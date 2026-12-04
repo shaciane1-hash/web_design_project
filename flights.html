@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flights | SkyEscape</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header><nav class="navbar">
+        <a href="index.html" class="logo">✈ SkyEscape</a>
+        <ul class="nav-links"><li><a href="destinations.html">Destinations</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="flights.html">Flights</a></li>
+            <li><a href="hotels.html">Hotels</a></li>
+            <li class="nav-more">
+                <details class="nav-menu">
+                    <summary>More</summary>
+                    <div class="nav-dropdown">
+                        <a href="about.html">About</a>
+                        <a href="contact.html">Contact</a>
+                        <a href="account.html">Account</a>
+                        <a href="login.html">Login</a>
+                        <a href="signup.html">Sign Up</a>
+                    </div>
+                </details>
+            </li>
+        </ul>
+        <div class="nav-buttons">
+            <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">Dark mode</button><a href="cart.html" class="login-btn">Cart <span data-cart-count>0</span></a></div>
+    </nav></header>
+    <main class="page-main flights-page">
+        <header class="page-heading"><p class="eyebrow">Flights only · Sample fares</p><h1>Find Flights Today!</h1><p>Compare standalone one-way fares between destinations around the world. Filter the list or sort by the lowest price.</p></header>
+        <form class="flight-filters" id="flight-filters">
+            <label>From<input type="search" name="origin" placeholder="City or airport"></label>
+            <label>To<input type="search" name="destination" placeholder="City or airport"></label>
+            <label>Destination continent<select name="continent"><option value="">All continents</option><option>Africa</option><option>Asia</option><option>Europe</option><option>North America</option><option>South America</option><option>Oceania</option></select></label>
+            <label>Airline<select name="airline"><option value="">Any airline</option><option>Atlantic Connect</option><option>Coastline Air</option><option>Desert Connect</option><option>EuroConnect</option><option>Island Air</option><option>Meridian Air</option><option>Northstar Air</option><option>Pacific Air</option><option>Safari Air</option><option>SkyEscape Air</option></select></label>
+            <label class="fare-filter">Maximum fare <output id="fare-output" for="max-fare">€1,200</output><input id="max-fare" type="range" name="maxPrice" min="50" max="1200" step="25" value="1200"></label>
+            <label>Sort by<select name="sort"><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="duration-asc">Shortest flight</option></select></label>
+            <div class="flight-filter-actions"><button type="submit">Apply filters</button><button type="reset" class="secondary-button">Reset</button></div>
+        </form>
+        <div class="flight-result-heading"><p id="flight-count" aria-live="polite">15 sample flights</p><p id="flight-search-context">Sample fares are per person, one-way, and not live availability.</p></div>
+        <section class="flight-results" id="flight-results" aria-label="Flight results">
+            <article class="flight-result" data-flight-card data-origin="London" data-destination="Paris" data-continent="Europe" data-airline="EuroConnect" data-price="79" data-duration="80">
+                <div class="flight-carrier"><p class="eyebrow">Europe · Direct</p><strong>EuroConnect</strong><span>Economy</span></div><div class="flight-route"><div><span class="airport-code">LHR</span><strong>London</strong></div><span class="route-arrow" aria-hidden="true">→</span><div><span class="airport-code">CDG</span><strong>Paris</strong></div></div><p class="flight-duration">1h 20m<br><span>Nonstop</span></p><div class="flight-book"><strong>€79</strong><span>per person</span><button data-add-to-cart data-product-id="flight-london-paris" data-product-name="London to Paris Flight" data-product-price="79">Add flight</button></div>
+            </article>
+            <article class="flight-result" data-flight-card data-origin="Madrid" data-destination="Lisbon" data-continent="Europe" data-airline="EuroConnect" data-price="55" data-duration="80">
+                <div class="flight-carrier"><p class="eyebrow">Europe · Direct</p><strong>EuroConnect</strong><span>Economy</span></div><div class="flight-route"><div><span class="airport-code">MAD</span><strong>Madrid</strong></div><span class="route-arrow" aria-hidden="true">→</span><div><span class="airport-code">LIS</span><strong>Lisbon</strong></div></div><p class="flight-duration">1h 20m<br><span>Nonstop</span></p><div class="flight-book"><strong>€55</strong><span>per person</span><button data-add-to-cart data-product-id="flight-madrid-lisbon" data-product-name="Madrid to Lisbon Flight" data-product-price="55">Add flight</button></div>
+            </article>
+            <article class="flight-result" data-flight-card data-origin="Dublin" data-destination="Rome" data-continent="Europe" data-airline="Atlantic Connect" data-price="119" data-duration="175">
+                <div class="flight-carrier"><p class="eyebrow">Europe · Direct</p><strong>Atlantic Connect</strong><span>Economy</span></div><div class="flight-route"><div><span class="airport-code">DUB</span><strong>Dublin</strong></div><span class="route-arrow" aria-hidden="true">→</span><div><span class="airport-code">FCO</span><strong>Rome</strong></div></div><p class="flight-duration">2h 55m<br><span>Nonstop</span></p><div class="flight-book"><strong>€119</strong><span>per person</span><button data-add-to-cart data-product-id="flight-dublin-rome" data-product-name="Dublin to Rome Flight" data-product-price="119">Add flight</button></div>
+            </article>
+            <article class="flight-result" data-flight-card data-origin="Reykjavik" data-destination="London" data-continent="Europe" data-airline="Northstar Air" data-price="129" data-duration="190">
+                <div class="flight-carrier"><p class="eyebrow">Europe · Direct</p><strong>Northstar Air</strong><span>Economy</span></div><div class="flight-route"><div><span class="airport-code">KEF</span><strong>Reykjavik</strong></div><span class="route-arrow" aria-hidden="true">→</span><div><span class="airport-code">LGW</span><strong>London</strong></div></div><p class="flight-duration">3h 10m<br><span>Nonstop</span></p><div class="flight-book"><strong>€129</strong><span>per person</span><button data-add-to-cart data-product-id="flight-reykjavik-london" data-product-name="Reykjavik to London Flight" data-product-price="129">Add flight</button></div>
+            </article>
+            <article class="flight-result" data-flight-card data-origin="Singapore" data-destination="Bali" data-continent="Asia" data-airline="Island Air" data-price="78" data-duration="165">
+                <div class="flight-carrier"><p class="eyebrow">Asia · Direct</p><strong>Island Air</strong><span>Economy</span></div><div class="flight-route"><div><span class="airport-code">SIN</span><strong>Singapore</strong></div><span class="route-arrow" aria-hidden="true">→</span><div><span class="airport-code">DPS</span><strong>Bali</strong></div></div><p class="flight-duration">2h 45m<br><span>Nonstop</span></p><div class="flight-book"><strong>€78</strong><span>per person</span><button data-add-to-cart data-product-id="flight-singapore-bali" data-product-name="Singapore to Bali Flight" data-product-price="78">Add flight</button></div>
+            </article>
+            <article class="flight-result" data-flight-card data-origin="Tokyo" data-destination="Seoul" data-continent="Asia" data-airline="Pacific Air" data-price="95" data-duration="150">
+                <div class="flight-carrier"><p class="eyebrow">Asia · Direct</p><strong>Pacific Air</strong><span>Economy</span></div><div class="flight-route"><div><span class="airport-code">HND</span><strong>Tokyo</strong></div><span class="route-arrow" aria-hidden="true">→</span><div><span class="airport-code">ICN</span><strong>Seoul</strong></div></div><p class="flight-duration">2h 30m<br><span>Nonstop</span></p><div class="flight-book"><strong>€95</strong><span>per person</span><button data-add-to-cart data-product-id="flight-tokyo-seoul" data-product-name="Tokyo to Seoul Flight" data-product-price="95">Add flight</button></div>
+            </article>
+            <article class="flight-result" data-flight-card data-origin="Dubai" data-destination="Bangkok" data-continent="Asia" data-airline="Desert Connect" data-price="229" data-duration="365">
+                <div class="flight-carrier"><p class="eyebrow">Asia · Direct</p><strong>Desert Connect</strong><span>Economy</span></div><div class="flight-route"><div><span class="airport-code">DXB</span><strong>Dubai</strong></div><span class="route-arrow" aria-hidden="true">→</span><div><span class="airport-code">BKK</span><strong>Bangkok</strong></div></div><p class="flight-duration">6h 05m<br><span>Nonstop</span></p><div class="flight-book"><strong>€229</strong><span>per person</span><button data-add-to-cart data-product-id="flight-dubai-bangkok" data-product-name="Dubai to Bangkok Flight" data-product-price="229">Add flight</button></div>
+            </article>
+            <article class="flight-result" data-flight-card data-origin="New York" data-destination="Toronto" data-continent="North America" data-airline="Coastline Air" data-price="137" data-duration="105">
+                <div class="flight-carrier"><p class="eyebrow">North America · Direct</p><strong>Coastline Air</strong><span>Economy</span></div><div class="flight-route"><div><span class="airport-code">JFK</span><strong>New York</strong></div><span class="route-arrow" aria-hidden="true">→</span><div><span class="airport-code">YYZ</span><strong>Toronto</strong></div></div><p class="flight-duration">1h 45m<br><span>Nonstop</span></p><div class="flight-book"><strong>€137</strong><span>per person</span><button data-add-to-cart data-product-id="flight-new-york-toronto" data-product-name="New York to Toronto Flight" data-product-price="137">Add flight</button></div>
+            </article>
+            <article class="flight-result" data-flight-card data-origin="Los Angeles" data-destination="Vancouver" data-continent="North America" data-airline="Northstar Air" data-price="129" data-duration="180">
+                <div class="flight-carrier"><p class="eyebrow">North America · Direct</p><strong>Northstar Air</strong><span>Economy</span></div><div class="flight-route"><div><span class="airport-code">LAX</span><strong>Los Angeles</strong></div><span class="route-arrow" aria-hidden="true">→</span><div><span class="airport-code">YVR</span><strong>Vancouver</strong></div></div><p class="flight-duration">3h 00m<br><span>Nonstop</span></p><div class="flight-book"><strong>€129</strong><span>per person</span><button data-add-to-cart data-product-id="flight-la-vancouver" data-product-name="Los Angeles to Vancouver Flight" data-product-price="129">Add flight</button></div>
+            </article>
+            <article class="flight-result" data-flight-card data-origin="Sao Paulo" data-destination="Buenos Aires" data-continent="South America" data-airline="Meridian Air" data-price="139" data-duration="185">
+                <div class="flight-carrier"><p class="eyebrow">South America · Direct</p><strong>Meridian Air</strong><span>Economy</span></div><div class="flight-route"><div><span class="airport-code">GRU</span><strong>Sao Paulo</strong></div><span class="route-arrow" aria-hidden="true">→</span><div><span class="airport-code">EZE</span><strong>Buenos Aires</strong></div></div><p class="flight-duration">3h 05m<br><span>Nonstop</span></p><div class="flight-book"><strong>€139</strong><span>per person</span><button data-add-to-cart data-product-id="flight-sao-paulo-buenos-aires" data-product-name="Sao Paulo to Buenos Aires Flight" data-product-price="139">Add flight</button></div>
+            </article>
+            <article class="flight-result" data-flight-card data-origin="Santiago" data-destination="Lima" data-continent="South America" data-airline="Meridian Air" data-price="189" data-duration="210">
+                <div class="flight-carrier"><p class="eyebrow">South America · Direct</p><strong>Meridian Air</strong><span>Economy</span></div><div class="flight-route"><div><span class="airport-code">SCL</span><strong>Santiago</strong></div><span class="route-arrow" aria-hidden="true">→</span><div><span class="airport-code">LIM</span><strong>Lima</strong></div></div><p class="flight-duration">3h 30m<br><span>Nonstop</span></p><div class="flight-book"><strong>€189</strong><span>per person</span><button data-add-to-cart data-product-id="flight-santiago-lima" data-product-name="Santiago to Lima Flight" data-product-price="189">Add flight</button></div>
+            </article>
+            <article class="flight-result" data-flight-card data-origin="Cape Town" data-destination="Johannesburg" data-continent="Africa" data-airline="Safari Air" data-price="85" data-duration="120">
+                <div class="flight-carrier"><p class="eyebrow">Africa · Direct</p><strong>Safari Air</strong><span>Economy</span></div><div class="flight-route"><div><span class="airport-code">CPT</span><strong>Cape Town</strong></div><span class="route-arrow" aria-hidden="true">→</span><div><span class="airport-code">JNB</span><strong>Johannesburg</strong></div></div><p class="flight-duration">2h 00m<br><span>Nonstop</span></p><div class="flight-book"><strong>€85</strong><span>per person</span><button data-add-to-cart data-product-id="flight-cape-town-johannesburg" data-product-name="Cape Town to Johannesburg Flight" data-product-price="85">Add flight</button></div>
+            </article>
+            <article class="flight-result" data-flight-card data-origin="Nairobi" data-destination="Zanzibar" data-continent="Africa" data-airline="Safari Air" data-price="119" data-duration="80">
+                <div class="flight-carrier"><p class="eyebrow">Africa · Direct</p><strong>Safari Air</strong><span>Economy</span></div><div class="flight-route"><div><span class="airport-code">NBO</span><strong>Nairobi</strong></div><span class="route-arrow" aria-hidden="true">→</span><div><span class="airport-code">ZNZ</span><strong>Zanzibar</strong></div></div><p class="flight-duration">1h 20m<br><span>Nonstop</span></p><div class="flight-book"><strong>€119</strong><span>per person</span><button data-add-to-cart data-product-id="flight-nairobi-zanzibar" data-product-name="Nairobi to Zanzibar Flight" data-product-price="119">Add flight</button></div>
+            </article>
+            <article class="flight-result" data-flight-card data-origin="Sydney" data-destination="Auckland" data-continent="Oceania" data-airline="Pacific Air" data-price="95" data-duration="190">
+                <div class="flight-carrier"><p class="eyebrow">Oceania · Direct</p><strong>Pacific Air</strong><span>Economy</span></div><div class="flight-route"><div><span class="airport-code">SYD</span><strong>Sydney</strong></div><span class="route-arrow" aria-hidden="true">→</span><div><span class="airport-code">AKL</span><strong>Auckland</strong></div></div><p class="flight-duration">3h 10m<br><span>Nonstop</span></p><div class="flight-book"><strong>€95</strong><span>per person</span><button data-add-to-cart data-product-id="flight-sydney-auckland" data-product-name="Sydney to Auckland Flight" data-product-price="95">Add flight</button></div>
+            </article>
+            <article class="flight-result" data-flight-card data-origin="Melbourne" data-destination="Singapore" data-continent="Asia" data-airline="SkyEscape Air" data-price="385" data-duration="480">
+                <div class="flight-carrier"><p class="eyebrow">Asia · Direct</p><strong>SkyEscape Air</strong><span>Economy</span></div><div class="flight-route"><div><span class="airport-code">MEL</span><strong>Melbourne</strong></div><span class="route-arrow" aria-hidden="true">→</span><div><span class="airport-code">SIN</span><strong>Singapore</strong></div></div><p class="flight-duration">8h 00m<br><span>Nonstop</span></p><div class="flight-book"><strong>€385</strong><span>per person</span><button data-add-to-cart data-product-id="flight-melbourne-singapore" data-product-name="Melbourne to Singapore Flight" data-product-price="385">Add flight</button></div>
+            </article>
+        </section>
+        <p class="flight-empty" id="flight-empty" hidden>No sample flights match these filters. Try another route or raise the maximum fare.</p>
+        <p class="prototype-note">All routes and prices are sample data for this static prototype. Availability and fares are not live, and adding a flight does not make a reservation.</p>
+    </main>
+    <footer><h3>SkyEscape</h3><p>Making travel simple, affordable and unforgettable.</p><p>Prototype only · © 2026 SkyEscape</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>

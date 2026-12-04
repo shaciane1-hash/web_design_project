@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Checkout | SkyEscape</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header><nav class="navbar">
+        <a href="index.html" class="logo">✈ SkyEscape</a>
+        <ul class="nav-links">
+            <li>
+                <a href="destinations.html">Destinations</a></li>
+                <li>
+                    <a href="packages.html">Packages</a>
+                </li>
+                <li>
+                    <a href="flights.html">Flights</a>
+                </li>
+                <li>
+                    <a href="hotels.html">Hotels</a>
+                </li>
+                <li class="nav-more">
+                    <details class="nav-menu">
+                        <summary>More</summary>
+                        <div class="nav-dropdown">
+                            <a href="about.html">About</a>
+                            <a href="contact.html">Contact</a>
+                            <a href="account.html">Account</a>
+                            <a href="login.html">Login</a>
+                            <a href="signup.html">Sign Up</a>
+                        </div>
+                    </details>
+                </li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">Dark mode</button>
+                <a href="cart.html" class="login-btn">Cart <span data-cart-count>0</span></a>
+            </div>
+        </nav>
+    </header>
+    <main class="page-main checkout-page">
+        <header class="page-heading"><p class="eyebrow">Checkout · demonstration</p>
+            <h1>Payment details</h1>
+            <p>This is a static prototype. No payment will be authorized or processed.</p>
+        </header>
+        <div class="checkout-layout">
+            <section class="form-panel payment-panel">
+            <div class="prototype-warning" role="note">
+                <strong>Demo only</strong>
+                <p>Do not enter real payment information. Form details are never saved or transmitted.</p>
+            </div>
+            <div class="auth-required" id="auth-required" hidden>
+                <p>Please sign in to continue to the demo checkout.</p>
+                <a class="primary-link" href="login.html?next=payment.html">Sign in</a>
+            </div>
+            <form id="payment-form" autocomplete="off">
+                <h2>Billing contact</h2><label for="billing-name">Name on booking</label>
+                <input id="billing-name" name="name" autocomplete="name" required>
+                <label for="billing-email">Email address</label>
+                <input id="billing-email" name="email" type="email" autocomplete="email" required>
+                <h2>Test payment method</h2>
+                <label for="card-number">Card number</label>
+                <input id="card-number" name="card-number" inputmode="numeric" autocomplete="off" placeholder="Any 13–19 digits" required>
+                <div class="field-row"><div><label for="card-expiry">Expiry</label>
+                    <input id="card-expiry" name="expiry" placeholder="MM/YY" autocomplete="off" required>
+                </div>
+                <div>
+                    <label for="card-cvc">CVC</label>
+                    <input id="card-cvc" name="cvc" inputmode="numeric" placeholder="3–4 digits" autocomplete="off" required>
+                </div>
+            </div>
+                <button type="submit">Place demo order</button>
+                <p class="form-message" id="payment-message" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+        <aside class="order-panel">
+            <h2>Your trip total</h2>
+            <div id="checkout-items">
+
+            </div>
+            <div class="summary-line summary-total">
+                <span>Total</span>
+                <strong class="cart-total">€0</strong>
+            </div>
+            <a href="cart.html" class="text-link">Return to cart</a></aside>
+        </div>
+    </main>
+    <footer><h3>SkyEscape</h3><p>Making travel simple, affordable and unforgettable.</p><p>Prototype only · © 2026 SkyEscape</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

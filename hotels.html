@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotels & Stays | SkyEscape</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header><nav class="navbar">
+        <a href="index.html" class="logo">✈ SkyEscape</a>
+        <ul class="nav-links"><li><a href="destinations.html">Destinations</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="flights.html">Flights</a></li>
+            <li><a href="hotels.html">Hotels</a></li>
+            <li class="nav-more">
+                <details class="nav-menu">
+                    <summary>More</summary>
+                    <div class="nav-dropdown">
+                        <a href="about.html">About</a>
+                        <a href="contact.html">Contact</a>
+                        <a href="account.html">Account</a>
+                        <a href="login.html">Login</a>
+                        <a href="signup.html">Sign Up</a>
+                    </div>
+                </details>
+            </li>
+        </ul>
+        <div class="nav-buttons"><button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">Dark mode</button><a href="cart.html" class="login-btn">Cart <span data-cart-count>0</span></a></div>
+    </nav></header>
+    <main class="page-main hotels-page">
+        <header class="page-heading"><p class="eyebrow">A place to land</p><h1>Find your stay</h1><p>Browse hotels on their own, separate from holiday packages. Rates are sample nightly prices, not live availability.</p></header>
+        <form class="hotel-filters" id="hotel-filters">
+            <label>City or hotel<input type="search" name="location" placeholder="Try Rome, Bali, or boutique"></label>
+            <label>Continent<select name="continent"><option value="">All continents</option><option>Africa</option><option>Asia</option><option>Europe</option><option>North America</option><option>South America</option><option>Oceania</option></select></label>
+            <label>Minimum rating<select name="rating"><option value="0">Any rating</option><option value="4">4 stars and up</option><option value="4.5">4.5 stars and up</option></select></label>
+            <label class="hotel-price-filter">Maximum nightly rate <output id="hotel-price-output" for="hotel-max-price">€800</output><input id="hotel-max-price" type="range" name="maxPrice" min="50" max="800" step="25" value="800"></label>
+            <label>Sort by<select name="sort"><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="rating-desc">Guest rating</option></select></label>
+            <div class="hotel-filter-actions"><button type="submit">Apply filters</button><button type="reset" class="secondary-button">Reset</button></div>
+        </form>
+        <div class="hotel-result-heading"><p id="hotel-count" aria-live="polite">12 sample stays</p><p>Rates are per room, per night.</p></div>
+        <section class="hotel-grid" id="hotel-results" aria-label="Hotel results">
+            <article class="card hotel-card" data-hotel-card data-location="Bali Indonesia Palm Cove Resort" data-continent="Asia" data-rating="4.8" data-price="168">
+                <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d" alt="Resort pool surrounded by palms in Bali"><div class="card-content"><p class="eyebrow">Ubud, Indonesia · Asia</p>
+                    <h2>Palm Cove Retreat</h2><p class="hotel-rating">★ 4.8 <span>· Resort</span></p><p>Open-air suites, a quiet garden pool, and breakfast made with local produce.</p>
+                    <div class="product-footer"><strong>€168 <small>/ night</small></strong><button data-add-to-cart data-product-id="stay-bali-palm-cove" data-product-name="Palm Cove Retreat, Bali" data-product-price="168" data-product-unit="night">Add stay</button></div></div></article>
+
+            <article class="card hotel-card" data-hotel-card data-location="Tokyo Japan Shinjuku City Hotel" data-continent="Asia" data-rating="4.5" data-price="142">
+                <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb" alt="Modern city hotel with illuminated windows"><div class="card-content"><p class="eyebrow">Tokyo, Japan · Asia</p>
+                    <h2>Shinjuku City Hotel</h2><p class="hotel-rating">★ 4.5 <span>· Hotel</span></p><p>Compact design rooms near rail links, restaurants, and late-night city life.</p>
+                    <div class="product-footer"><strong>€142 <small>/ night</small></strong><button data-add-to-cart data-product-id="stay-tokyo-shinjuku" data-product-name="Shinjuku City Hotel, Tokyo" data-product-price="142" data-product-unit="night">Add stay</button></div></div></article>
+
+            <article class="card hotel-card" data-hotel-card data-location="Dubai United Arab Emirates Marina View" data-continent="Asia" data-rating="4.7" data-price="235">
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945" alt="Luxury hotel pool overlooking a city"><div class="card-content"><p class="eyebrow">Dubai, UAE · Asia</p>
+                    <h2>Marina View Suites</h2><p class="hotel-rating">★ 4.7 <span>· Suites</span></p><p>Spacious rooms near the waterfront promenade with a rooftop pool.</p>
+                    <div class="product-footer"><strong>€235 <small>/ night</small></strong><button data-add-to-cart data-product-id="stay-dubai-marina" data-product-name="Marina View Suites, Dubai" data-product-price="235" data-product-unit="night">Add stay</button></div></div></article>
+
+            <article class="card hotel-card" data-hotel-card data-location="Paris France Left Bank House" data-continent="Europe" data-rating="4.6" data-price="219">
+                <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791" alt="Elegant boutique hotel room in Paris"><div class="card-content"><p class="eyebrow">Paris, France · Europe</p>
+                    <h2>Left Bank House</h2><p class="hotel-rating">★ 4.6 <span>· Boutique</span></p><p>A calm, art-filled base a short walk from cafés and the river.</p>
+                    <div class="product-footer"><strong>€219 <small>/ night</small></strong><button data-add-to-cart data-product-id="stay-paris-left-bank" data-product-name="Left Bank House, Paris" data-product-price="219" data-product-unit="night">Add stay</button></div></div></article>
+
+            <article class="card hotel-card" data-hotel-card data-location="Rome Italy Trastevere Rooms" data-continent="Europe" data-rating="4.4" data-price="156">
+                <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32" alt="Warm boutique hotel bedroom in Rome"><div class="card-content"><p class="eyebrow">Rome, Italy · Europe</p>
+                    <h2>Trastevere Rooms</h2><p class="hotel-rating">★ 4.4 <span>· Guesthouse</span></p><p>Characterful rooms in a lively neighborhood close to trattorias.</p>
+                    <div class="product-footer"><strong>€156 <small>/ night</small></strong><button data-add-to-cart data-product-id="stay-rome-trastevere" data-product-name="Trastevere Rooms, Rome" data-product-price="156" data-product-unit="night">Add stay</button></div></div></article>
+
+            <article class="card hotel-card" data-hotel-card data-location="Santorini Greece Caldera House" data-continent="Europe" data-rating="4.9" data-price="318">
+                <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff" alt="Whitewashed hotel overlooking Santorini's caldera"><div class="card-content"><p class="eyebrow">Santorini, Greece · Europe</p>
+                    <h2>Caldera House</h2><p class="hotel-rating">★ 4.9 <span>· Guesthouse</span></p><p>Bright island rooms with a terrace for long views over the caldera.</p>
+                    <div class="product-footer"><strong>€318 <small>/ night</small></strong><button data-add-to-cart data-product-id="stay-santorini-caldera" data-product-name="Caldera House, Santorini" data-product-price="318" data-product-unit="night">Add stay</button></div></div></article>
+
+            <article class="card hotel-card" data-hotel-card data-location="Nairobi Kenya Acacia Garden Lodge" data-continent="Africa" data-rating="4.5" data-price="129">
+                <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6" alt="Lodge pool surrounded by leafy gardens"><div class="card-content"><p class="eyebrow">Nairobi, Kenya · Africa</p>
+                    <h2>Acacia Garden Lodge</h2><p class="hotel-rating">★ 4.5 <span>· Lodge</span></p><p>A green, restful city base with a garden courtyard and local dining.</p>
+                    <div class="product-footer"><strong>€129 <small>/ night</small></strong><button data-add-to-cart data-product-id="stay-nairobi-acacia" data-product-name="Acacia Garden Lodge, Nairobi" data-product-price="129" data-product-unit="night">Add stay</button></div></div></article>
+
+            <article class="card hotel-card" data-hotel-card data-location="Cape Town South Africa Harbour House" data-continent="Africa" data-rating="4.7" data-price="184">
+                <img src="https://images.unsplash.com/photo-1568084680786-a84f91d1153c" alt="Coastal boutique hotel in Cape Town"><div class="card-content"><p class="eyebrow">Cape Town, South Africa · Africa</p>
+                    <h2>Harbour House</h2><p class="hotel-rating">★ 4.7 <span>· Boutique</span></p><p>Easy access to the waterfront, mountain trails, and neighborhood cafés.</p>
+                    <div class="product-footer"><strong>€184 <small>/ night</small></strong><button data-add-to-cart data-product-id="stay-cape-town-harbour" data-product-name="Harbour House, Cape Town" data-product-price="184" data-product-unit="night">Add stay</button></div></div></article>
+
+            <article class="card hotel-card" data-hotel-card data-location="New York United States Midtown Loft Hotel" data-continent="North America" data-rating="4.3" data-price="279">
+                <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a" alt="Modern boutique hotel room in New York"><div class="card-content"><p class="eyebrow">New York, USA · North America</p>
+                    <h2>Midtown Loft Hotel</h2><p class="hotel-rating">★ 4.3 <span>· Hotel</span></p><p>Well-connected city rooms with a bright lounge and a neighborhood café.</p>
+                    <div class="product-footer"><strong>€279 <small>/ night</small></strong><button data-add-to-cart data-product-id="stay-new-york-midtown" data-product-name="Midtown Loft Hotel, New York" data-product-price="279" data-product-unit="night">Add stay</button></div></div></article>
+
+            <article class="card hotel-card" data-hotel-card data-location="Vancouver Canada Cedar Quay" data-continent="North America" data-rating="4.6" data-price="205">
+                <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427" alt="Bright contemporary hotel suite in Vancouver"><div class="card-content"><p class="eyebrow">Vancouver, Canada · North America</p>
+                    <h2>Cedar Quay</h2><p class="hotel-rating">★ 4.6 <span>· Suites</span></p><p>Quiet suites between the waterfront, city parks, and local markets.</p>
+                    <div class="product-footer"><strong>€205 <small>/ night</small></strong><button data-add-to-cart data-product-id="stay-vancouver-cedar" data-product-name="Cedar Quay, Vancouver" data-product-price="205" data-product-unit="night">Add stay</button></div></div></article>
+
+            <article class="card hotel-card" data-hotel-card data-location="Buenos Aires Argentina Palermo Garden Hotel" data-continent="South America" data-rating="4.5" data-price="118">
+                <img src="https://images.unsplash.com/photo-1561882468-9110e03e0f78" alt="Garden courtyard at a Buenos Aires hotel"><div class="card-content"><p class="eyebrow">Buenos Aires, Argentina · South America</p>
+                    <h2>Palermo Garden Hotel</h2><p class="hotel-rating">★ 4.5 <span>· Boutique</span></p><p>Leafy courtyard rooms near bookshops, restaurants, and late-night tango.</p>
+                    <div class="product-footer"><strong>€118 <small>/ night</small></strong><button data-add-to-cart data-product-id="stay-buenos-aires-palermo" data-product-name="Palermo Garden Hotel, Buenos Aires" data-product-price="118" data-product-unit="night">Add stay</button></div></div></article>
+
+            <article class="card hotel-card" data-hotel-card data-location="Sydney Australia Harbour Light Hotel" data-continent="Oceania" data-rating="4.7" data-price="248">
+                <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb" alt="Contemporary harbour-side hotel in Sydney"><div class="card-content"><p class="eyebrow">Sydney, Australia · Oceania</p>
+                    <h2>Harbour Light Hotel</h2><p class="hotel-rating">★ 4.7 <span>· Hotel</span></p><p>Relaxed rooms with quick connections to the harbour and city beaches.</p>
+                    <div class="product-footer"><strong>€248 <small>/ night</small></strong><button data-add-to-cart data-product-id="stay-sydney-harbour" data-product-name="Harbour Light Hotel, Sydney" data-product-price="248" data-product-unit="night">Add stay</button></div></div></article>
+
+            <article class="card hotel-card" data-hotel-card data-location="Reykjavik Iceland Old Harbour Guesthouse" data-continent="Europe" data-rating="4.6" data-price="174">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Colorful Reykjavik rooftops beneath open skies"><div class="card-content"><p class="eyebrow">Reykjavik, Iceland · Europe</p>
+                    <h2>Old Harbour Guesthouse</h2><p class="hotel-rating">★ 4.6 <span>· Guesthouse</span></p><p>A warm, practical base near the harbor, local pools, and central cafés.</p>
+                    <div class="product-footer"><strong>€174 <small>/ night</small></strong><button data-add-to-cart data-product-id="stay-reykjavik-harbor" data-product-name="Old Harbour Guesthouse, Reykjavik" data-product-price="174" data-product-unit="night">Add stay</button></div></div></article>
+                    
+        </section>
+        <p class="hotel-empty" id="hotel-empty" hidden>No stays match those filters. Try broadening the location or price range.</p>
+        <p class="prototype-note">Hotel listings and rates are sample data. They are not live offers or reservations.</p>
+    </main>
+    <footer><h3>SkyEscape</h3><p>Making travel simple, affordable and unforgettable.</p><p>Prototype only · © 2026 SkyEscape</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>
